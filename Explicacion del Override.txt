@@ -1,0 +1,1 @@
+El @Override es una anotación que nos sirve para que una clase hija sobrescriba un método que ya esta definido en la clase principal o superclase. Si no se coloca, sigue funcionando, pero sin embargo no se sobrescribira nada y el metodo original seguira ejecutandose sin que el compilador nos avise.
